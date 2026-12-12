@@ -68,7 +68,7 @@ I study Computer Engineering at the Polytechnic University of Viana do Castelo. 
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&card_width=420&theme=github_dark"><img src="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&card_width=420" alt="GitHub stats" height="170"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html,css,shaderlab&exclude_repo=love-advent,love-bouquet&hide_border=true&card_width=380&theme=github_dark"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html,css,shaderlab&exclude_repo=love-advent,love-bouquet&hide_border=true&card_width=380" alt="Most used languages" height="170"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html%2Ccss%2Cshaderlab&exclude_repo=love-advent%2Clove-bouquet&hide_border=true&card_width=380&theme=github_dark"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html%2Ccss%2Cshaderlab&exclude_repo=love-advent%2Clove-bouquet&hide_border=true&card_width=380" alt="Most used languages" height="170"></picture>
 </p>
 
 <p align="center">
