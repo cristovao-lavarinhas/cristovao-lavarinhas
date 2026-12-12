@@ -1,5 +1,7 @@
 <h1>Cristóvão Lavarinhas</h1>
 
+<a href="https://cristovao-lavarinhas.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=E8590C&vCenter=true&width=560&lines=AI+%C2%B7+computer+vision+%C2%B7+local+LLMs;Security+monitoring+%C2%B7+honeypots+%C2%B7+SIEM;Full-stack+with+React,+Node.js+and+FastAPI;Open+to+work+and+projects" alt="AI, security and full-stack developer"></a>
+
 **Computer Engineering student in Viana do Castelo, Portugal. I build software with AI, security and an eye for detail.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-cristovao--lavarinhas.vercel.app-E8590C?style=flat-square)](https://cristovao-lavarinhas.vercel.app)
@@ -58,6 +60,21 @@ I study Computer Engineering at the Polytechnic University of Viana do Castelo. 
   </tr>
 </table>
 
+## GitHub activity
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&hide_rank=true&card_width=420&bg_color=00000000&title_color=E8590C&icon_color=E8590C&text_color=8B949E&hide_border=true" alt="GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html,css,shaderlab&exclude_repo=love-advent,love-bouquet&card_width=380&bg_color=00000000&title_color=E8590C&icon_color=E8590C&text_color=8B949E&hide_border=true" alt="Most used languages" height="170">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=cristovao-lavarinhas&hide_border=true&background=00000000&ring=E8590C&fire=E8590C&currStreakNum=E8590C&sideNums=E8590C&currStreakLabel=E8590C&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="Contribution streak">
+</p>
+
 ## Tech stack
 
 **Languages**<br>
@@ -97,3 +114,7 @@ I study Computer Engineering at the Polytechnic University of Viana do Castelo. 
 - **BSc in Computer Engineering** · Polytechnic University of Viana do Castelo · <sub>Sep 2023 – present</sub>
 - **Product Development Intern** · Ubiquity Technology · <sub>Feb 2023 – Jul 2023</sub>
 - **CTeSP in Programming Technologies and Information Systems** · Polytechnic University of Viana do Castelo · <sub>Sep 2021 – Jul 2023</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cristovao-lavarinhas/cristovao-lavarinhas/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/cristovao-lavarinhas/cristovao-lavarinhas/output/github-snake.svg" alt="Snake eating my contribution graph"></picture>
+</p>
