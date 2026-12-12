@@ -67,12 +67,12 @@ I study Computer Engineering at the Polytechnic University of Viana do Castelo. 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&card_width=420&theme=github_dark#gh-dark-mode-only" alt="GitHub stats" height="170"><img src="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&card_width=420#gh-light-mode-only" alt="GitHub stats" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html,css,shaderlab&exclude_repo=love-advent,love-bouquet&hide_border=true&card_width=380&theme=github_dark#gh-dark-mode-only" alt="Most used languages" height="170"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html,css,shaderlab&exclude_repo=love-advent,love-bouquet&hide_border=true&card_width=380#gh-light-mode-only" alt="Most used languages" height="170">
+  <img src="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&hide_rank=true&card_width=420&bg_color=00000000&title_color=E8590C&icon_color=E8590C&text_color=8B949E&hide_border=true" alt="GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html,css,shaderlab&exclude_repo=love-advent,love-bouquet&card_width=380&bg_color=00000000&title_color=E8590C&icon_color=E8590C&text_color=8B949E&hide_border=true" alt="Most used languages" height="170">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=cristovao-lavarinhas&hide_border=true&theme=github-dark-blue#gh-dark-mode-only" alt="Contribution streak"><img src="https://streak-stats.demolab.com?user=cristovao-lavarinhas&hide_border=true#gh-light-mode-only" alt="Contribution streak">
+  <img src="https://streak-stats.demolab.com?user=cristovao-lavarinhas&hide_border=true&background=00000000&ring=E8590C&fire=E8590C&currStreakNum=E8590C&sideNums=E8590C&currStreakLabel=E8590C&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="Contribution streak">
 </p>
 
 ## Tech stack
@@ -116,5 +116,5 @@ I study Computer Engineering at the Polytechnic University of Viana do Castelo. 
 - **CTeSP in Programming Technologies and Information Systems** · Polytechnic University of Viana do Castelo · <sub>Sep 2021 – Jul 2023</sub>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cristovao-lavarinhas/cristovao-lavarinhas/output/github-snake-dark.svg#gh-dark-mode-only" alt="Snake eating my contribution graph"><img src="https://raw.githubusercontent.com/cristovao-lavarinhas/cristovao-lavarinhas/output/github-snake.svg#gh-light-mode-only" alt="Snake eating my contribution graph">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cristovao-lavarinhas/cristovao-lavarinhas/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/cristovao-lavarinhas/cristovao-lavarinhas/output/github-snake.svg" alt="Snake eating my contribution graph"></picture>
 </p>
