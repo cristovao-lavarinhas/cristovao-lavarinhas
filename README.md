@@ -93,9 +93,7 @@ I study Computer Engineering at the Polytechnic University of Viana do Castelo. 
 
 ## Experience
 
-| | |
-| --- | --- |
-| **Cybersecurity Intern** · EMDEP Testboards | Feb 2026 – Jul 2026 |
-| **BSc in Computer Engineering** · Polytechnic University of Viana do Castelo | Sep 2023 – present |
-| **Product Development Intern** · Ubiquity Technology | Feb 2023 – Jul 2023 |
-| **CTeSP in Programming Technologies and Information Systems** · Polytechnic University of Viana do Castelo | Sep 2021 – Jul 2023 |
+- **Cybersecurity Intern** · EMDEP Testboards · <sub>Feb 2026 – Jul 2026</sub>
+- **BSc in Computer Engineering** · Polytechnic University of Viana do Castelo · <sub>Sep 2023 – present</sub>
+- **Product Development Intern** · Ubiquity Technology · <sub>Feb 2023 – Jul 2023</sub>
+- **CTeSP in Programming Technologies and Information Systems** · Polytechnic University of Viana do Castelo · <sub>Sep 2021 – Jul 2023</sub>
