@@ -1,6 +1,6 @@
 <h1>Cristóvão Lavarinhas</h1>
 
-<a href="https://cristovao-lavarinhas.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=E8590C&vCenter=true&width=560&lines=AI+%C2%B7+computer+vision+%C2%B7+local+LLMs;Security+monitoring+%C2%B7+honeypots+%C2%B7+SIEM;Full-stack+with+React%2C+Node.js+and+FastAPI;Open+to+work+and+projects" alt="AI, security and full-stack developer"></a>
+<a href="https://cristovao-lavarinhas.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=E8590C&vCenter=true&width=560&lines=AI+%C2%B7+computer+vision+%C2%B7+local+LLMs;Security+monitoring+%C2%B7+honeypots+%C2%B7+SIEM;Full-stack+with+React,+Node.js+and+FastAPI;Open+to+work+and+projects" alt="AI, security and full-stack developer"></a>
 
 **Computer Engineering student in Viana do Castelo, Portugal. I build software with AI, security and an eye for detail.**
 
@@ -67,12 +67,12 @@ I study Computer Engineering at the Polytechnic University of Viana do Castelo. 
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&card_width=420&theme=github_dark"><img src="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&card_width=420" alt="GitHub stats" height="170"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html%2Ccss%2Cshaderlab&exclude_repo=love-advent%2Clove-bouquet&hide_border=true&card_width=380&theme=github_dark"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html%2Ccss%2Cshaderlab&exclude_repo=love-advent%2Clove-bouquet&hide_border=true&card_width=380" alt="Most used languages" height="170"></picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&card_width=420&theme=github_dark#gh-dark-mode-only" alt="GitHub stats" height="170"><img src="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&card_width=420#gh-light-mode-only" alt="GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html,css,shaderlab&exclude_repo=love-advent,love-bouquet&hide_border=true&card_width=380&theme=github_dark#gh-dark-mode-only" alt="Most used languages" height="170"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html,css,shaderlab&exclude_repo=love-advent,love-bouquet&hide_border=true&card_width=380#gh-light-mode-only" alt="Most used languages" height="170">
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=cristovao-lavarinhas&hide_border=true&theme=github-dark-blue"><img src="https://streak-stats.demolab.com?user=cristovao-lavarinhas&hide_border=true" alt="Contribution streak"></picture>
+  <img src="https://streak-stats.demolab.com?user=cristovao-lavarinhas&hide_border=true&theme=github-dark-blue#gh-dark-mode-only" alt="Contribution streak"><img src="https://streak-stats.demolab.com?user=cristovao-lavarinhas&hide_border=true#gh-light-mode-only" alt="Contribution streak">
 </p>
 
 ## Tech stack
@@ -116,5 +116,5 @@ I study Computer Engineering at the Polytechnic University of Viana do Castelo. 
 - **CTeSP in Programming Technologies and Information Systems** · Polytechnic University of Viana do Castelo · <sub>Sep 2021 – Jul 2023</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cristovao-lavarinhas/cristovao-lavarinhas/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/cristovao-lavarinhas/cristovao-lavarinhas/output/github-snake.svg" alt="Snake eating my contribution graph"></picture>
+  <img src="https://raw.githubusercontent.com/cristovao-lavarinhas/cristovao-lavarinhas/output/github-snake-dark.svg#gh-dark-mode-only" alt="Snake eating my contribution graph"><img src="https://raw.githubusercontent.com/cristovao-lavarinhas/cristovao-lavarinhas/output/github-snake.svg#gh-light-mode-only" alt="Snake eating my contribution graph">
 </p>
