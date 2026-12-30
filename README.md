@@ -63,10 +63,6 @@ I study Computer Engineering at the Polytechnic University of Viana do Castelo. 
 ## GitHub activity
 
 <p align="center">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar">
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=cristovao-lavarinhas&show_icons=true&hide_rank=true&card_width=420&bg_color=00000000&title_color=E8590C&icon_color=E8590C&text_color=8B949E&hide_border=true" alt="GitHub stats" height="170">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristovao-lavarinhas&layout=compact&langs_count=8&hide=html,css,shaderlab&exclude_repo=love-advent,love-bouquet&card_width=380&bg_color=00000000&title_color=E8590C&icon_color=E8590C&text_color=8B949E&hide_border=true" alt="Most used languages" height="170">
 </p>
